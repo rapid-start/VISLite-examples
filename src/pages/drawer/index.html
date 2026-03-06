@@ -1,0 +1,45 @@
+<div class="dialog-example">
+    <div class="content">
+        <header>
+            <h2 style="background-image: url(./images/logo.png);">
+                手绘涂鸦
+            </h2>
+            <div class="win-btns">
+                <button class="close" style="background-image: url(./images/close-btn.png);"
+                    z-on:click="toWelcome">关闭</button>
+            </div>
+        </header>
+        <div class="toolbar">
+            <div class="tools-left">
+                <div class="colors">
+                    <span class="swatch" z-bind:active="color==='#000000'?'yes':''" data-color="#000000"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#e53935'?'yes':''" data-color="#e53935"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#fb8c00'?'yes':''" data-color="#fb8c00"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#fdd835'?'yes':''" data-color="#fdd835"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#43a047'?'yes':''" data-color="#43a047"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#1e88e5'?'yes':''" data-color="#1e88e5"
+                        z-on:click="setColor"></span>
+                    <span class="swatch" z-bind:active="color==='#8e24aa'?'yes':''" data-color="#8e24aa"
+                        z-on:click="setColor"></span>
+                </div>
+                <div class="size">
+                    <label style="white-space: nowrap;">线宽</label>
+                    <input type="range" min="1" max="40" value="3" z-on:input="setSize" />
+                </div>
+            </div>
+            <div class="tools-right">
+                <button class="btn" z-on:click="clearCanvas">清除</button>
+                <button class="btn primary" z-on:click="saveImage">保存</button>
+            </div>
+        </div>
+
+        <div class="drawer" id="content-id" z-on:mousedown="doStart" z-on:mousemove="doMove" z-on:mouseup="doEnd"
+            z-on:mouseleave="doEnd">
+        </div>
+    </div>
+</div>

@@ -26,6 +26,9 @@ export default defineRouter({
             }, {
                 path: "/sankey",
                 component: () => import("./pages/sankey/index.js"),
+            }, {
+                path: "/drawer",
+                component: () => import("./pages/drawer/index.js"),
             }
         ]
     }, {
