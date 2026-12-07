@@ -1,7 +1,6 @@
 const config = require('./webpack.config');
 const path = require('path');
 const TerserPlugin = require('terser-webpack-plugin');
-// const CopyPublicPlugin = require('../plugins/copy-public-plugin');
 
 config.mode = "production";
 config.output = {
@@ -16,10 +15,5 @@ config.optimization = {
         extractComments: false
     })]
 };
-// config.plugins.push(new CopyPublicPlugin({
-//     source: "public",
-//     target: "docs",
-//     ignore: ["index.html"]
-// }));
 
 module.exports = config;

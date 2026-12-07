@@ -3,6 +3,7 @@ import template from "./index.html"
 import style from "./index.scss"
 
 import Renderer3D from "@vislite/renderer3d"
+import axesTheme from "../../tools/axesTheme"
 
 const COUNT = 60
 
@@ -66,6 +67,7 @@ export default defineElement({
                 })
             })
             renderer.addAxes({
+                ...axesTheme(),
                 x: { min: -2, max: 2, ticks: 5, label: "X" },
                 y: { min: 0, max: 2.4, ticks: 4, label: "Y" },
                 z: { min: -2, max: 2, ticks: 5, label: "Z" }

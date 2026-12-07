@@ -4,6 +4,13 @@
         <h1>VISLite 系列用例 + 图表市场</h1>
         <p class='hero-sub'>汇总 VISLite 及相关产品的快速上手指例：每个用例均可下载 ZIP 本地独立运行（附带 SCSS 源码与接入说明），框架无关，可在 Zipaper / Vue / React / 普通 HTML 等任意项目中接入。</p>
         <div class='chips' id='market-chips'></div>
+        <div class='issue-cta'>
+            <div class='issue-cta-text'>
+                <strong>没有找到你想要的用例？</strong>
+                <span>欢迎提交 Issue 提出图表或场景需求，我们会持续补充可直接复制的示例。</span>
+            </div>
+            <a class='issue-cta-btn' href='https://github.com/rapid-start/VISLite-examples/issues/new' target='_blank' rel='noopener'>提交 Issue</a>
+        </div>
     </header>
 
     <div class='toolbar'>
@@ -28,8 +35,9 @@
     </div>
 
     <div class='grid' id='market-grid' role='list'></div>
+    <div class='sentinel' id='market-sentinel' hidden></div>
     <div class='empty' id='market-empty' hidden>
         <p>没有匹配的用例，换个关键词或筛选条件试试。</p>
+        <p class='empty-alt'>也可以 <a href='https://github.com/rapid-start/VISLite-examples/issues/new' target='_blank' rel='noopener'>提交 Issue</a> 提出你的需求。</p>
     </div>
 </section>
-<router></router>

@@ -7,6 +7,7 @@ import { LIBS } from "../../market/libs.js"
 import openBlank from "../../tools/openBlank"
 
 const DETAIL_STORAGE_KEY = "vislite-market-detail"
+const PAGE_SIZE = 16
 
 function escapeHtml(text) {
     return String(text == null ? "" : text)
@@ -28,7 +29,10 @@ export default defineElement({
             category: "全部",
             sort: "date",
             filters: new Set(),
-            list: []
+            filtered: [],
+            page: 1,
+            mountedCount: 0,
+            observer: null
         }
     },
 
@@ -135,46 +139,82 @@ export default defineElement({
                 (this.category === "全部" || item.category === this.category)
             )
 
-            result = [...result].sort((a, b) => b.updatedAt.localeCompare(a.updatedAt))
-
-            this.list = result
-            this.renderGrid()
+            this.filtered = result
+            this.page = 1
+            this.renderGrid(true)
+            this.observeSentinel()
         },
 
-        renderGrid() {
+        cardHTML(item) {
+            const libBadges = item.libs.map(lib =>
+                `<span class='lib'>${escapeHtml(LIBS[lib] ? LIBS[lib].label : lib)}</span>`
+            ).join("")
+            const tagChips = item.tags.map(tag => `<span class='tag'>${escapeHtml(tag)}</span>`).join("")
+            const statusClass = item.packaged ? "ok" : "preview"
+            const statusText = item.packaged ? "可下载 ZIP" : "在线预览"
+
+            return `
+            <article class='card' data-id='${escapeHtml(item.id)}' role='listitem' tabindex='0'>
+                <div class='cover' style='background-image:url("${escapeHtml(item.cover)}")'>
+                    ${item.featured ? "<span class='badge featured'>精选</span>" : ""}
+                    <span class='badge status ${statusClass}'>${statusText}</span>
+                </div>
+                <div class='body'>
+                    <h3 class='title'>${escapeHtml(item.title)}</h3>
+                    <p class='desc'>${escapeHtml(item.desc)}</p>
+                    <div class='meta'>${libBadges}${tagChips}</div>
+                </div>
+            </article>`
+        },
+
+        renderGrid(reset) {
             const grid = this.__el.querySelector("#market-grid")
             const empty = this.__el.querySelector("#market-empty")
             const count = this.__el.querySelector("#market-count")
 
-            count.textContent = `显示 ${this.list.length} / ${manifest.length} 个`
-            empty.hidden = this.list.length > 0
+            const visibleCount = Math.min(this.filtered.length, this.page * PAGE_SIZE)
+            count.textContent = `显示 ${visibleCount} / ${this.filtered.length} 个`
+            empty.hidden = this.filtered.length > 0
 
-            if (!this.list.length) {
+            if (!this.filtered.length) {
                 grid.innerHTML = ""
+                this.mountedCount = 0
                 return
             }
 
-            grid.innerHTML = this.list.map(item => {
-                const libBadges = item.libs.map(lib =>
-                    `<span class='lib'>${escapeHtml(LIBS[lib] ? LIBS[lib].label : lib)}</span>`
-                ).join("")
-                const tagChips = item.tags.map(tag => `<span class='tag'>${escapeHtml(tag)}</span>`).join("")
-                const statusClass = item.packaged ? "ok" : "preview"
-                const statusText = item.packaged ? "可下载 ZIP" : "在线预览"
+            const visible = this.filtered.slice(0, this.page * PAGE_SIZE)
+            if (reset) {
+                grid.innerHTML = ""
+                this.mountedCount = 0
+            }
 
-                return `
-                <article class='card' data-id='${escapeHtml(item.id)}' role='listitem' tabindex='0'>
-                    <div class='cover' style='background-image:url("${escapeHtml(item.cover)}")'>
-                        ${item.featured ? "<span class='badge featured'>精选</span>" : ""}
-                        <span class='badge status ${statusClass}'>${statusText}</span>
-                    </div>
-                    <div class='body'>
-                        <h3 class='title'>${escapeHtml(item.title)}</h3>
-                        <p class='desc'>${escapeHtml(item.desc)}</p>
-                        <div class='meta'>${libBadges}${tagChips}</div>
-                    </div>
-                </article>`
-            }).join("")
+            const fresh = visible.slice(this.mountedCount)
+            if (fresh.length) {
+                grid.insertAdjacentHTML("beforeend", fresh.map(item => this.cardHTML(item)).join(""))
+            }
+            this.mountedCount = visible.length
+        },
+
+        observeSentinel() {
+            if (this.observer) {
+                this.observer.disconnect()
+                this.observer = null
+            }
+            const sentinel = this.__el.querySelector("#market-sentinel")
+            if (!sentinel) return
+
+            const hasMore = this.filtered.length > this.page * PAGE_SIZE
+            sentinel.hidden = !hasMore
+            if (!hasMore) return
+
+            this.observer = new IntersectionObserver(entries => {
+                if (!entries.some(entry => entry.isIntersecting)) return
+                if (this.filtered.length <= this.page * PAGE_SIZE) return
+                this.page += 1
+                this.renderGrid(false)
+                this.observeSentinel()
+            }, { rootMargin: "120px" })
+            this.observer.observe(sentinel)
         },
 
         openDetail(id) {

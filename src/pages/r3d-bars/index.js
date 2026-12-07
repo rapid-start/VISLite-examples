@@ -3,6 +3,7 @@ import template from "./index.html"
 import style from "./index.scss"
 
 import Renderer3D from "@vislite/renderer3d"
+import axesTheme from "../../tools/axesTheme"
 
 const N = 4
 const STEP = 1.0
@@ -74,6 +75,7 @@ export default defineElement({
                 bars.push({ primitive: renderer.lastPrimitive, color, data: d })
             })
             renderer.addAxes({
+                ...axesTheme(),
                 x: { min: -2, max: 2, ticks: 5, label: "X" },
                 y: { min: 0, max: 2.5, ticks: 4, label: "Y" },
                 z: { min: -2, max: 2, ticks: 5, label: "Z" }

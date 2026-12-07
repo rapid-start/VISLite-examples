@@ -31,6 +31,18 @@ const VERSION_PKGS = {
     pointin: "pointin"
 }
 
+/** 下载包内独立 webpack 工程的构建工具版本（对齐本仓库 devDependencies） */
+const BUILD_DEPS = {
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.1",
+    "webpack-dev-server": "^4.11.1",
+    "sass": "^1.86.0",
+    "sass-loader": "^16.0.5",
+    "css-loader": "^7.1.2",
+    "style-loader": "^3.3.4",
+    "html-webpack-plugin": "^5.5.0"
+}
+
 function readVersions() {
     const versions = {}
     for (const [key, pkg] of Object.entries(VERSION_PKGS)) {
@@ -270,7 +282,7 @@ function parseDataFields(code) {
         if (colon < 0) return null
         const key = entry.slice(0, colon).trim()
         let valueRaw = entry.slice(colon + 1).trim()
-        const refMatch = valueRaw.match(/^ref\(\s*(['"][^'"]*['"])\s*\)$/)
+        const refMatch = valueRaw.match(/^ref\(\s*([\s\S]*)\)\s*$/)
         if (refMatch) valueRaw = refMatch[1]
         return { key, valueRaw }
     }).filter(Boolean)
@@ -308,6 +320,16 @@ function normalizeState(code, fields) {
     return out
 }
 
+/** 把 this.<method> 方法引用归一为顶层函数名 <method> */
+function normalizeMethods(code, methods) {
+    let out = code
+    for (const m of methods) {
+        const re = new RegExp("\\bthis\\." + m.name + "\\b", "g")
+        out = out.replace(re, m.name)
+    }
+    return out
+}
+
 /**
  * 剥离 zipaper 组件外壳，把站内页源码派生为框架无关的裸模块。
  * - 移除 zipaper / 模板 / 样式导入
@@ -326,8 +348,9 @@ function stripPagesShell(code, entry) {
     const body = extractCreatedBody(out)
     let bodyCode = body != null ? body : out
 
-    // 状态引用与根节点归一；删除 that=this 别名
+    // 状态引用、方法引用与根节点归一；删除 that=this 别名
     bodyCode = normalizeState(bodyCode, fields)
+    bodyCode = normalizeMethods(bodyCode, methods)
     bodyCode = bodyCode.replace(/this\.__el/g, "document").replace(/this\.\$el/g, "document")
     bodyCode = bodyCode.replace(/^\s*let\s+that\s*=\s*this\s*;?\s*$/gm, "")
 
@@ -339,7 +362,8 @@ function stripPagesShell(code, entry) {
     if (helpers) parts.push(helpers)
     for (const f of fields) parts.push(`let ${f.key} = ${f.valueRaw};`)
     for (const fn of methods) {
-        const bodyNorm = normalizeState(fn.body, fields)
+        let bodyNorm = normalizeState(fn.body, fields)
+        bodyNorm = normalizeMethods(bodyNorm, methods)
         parts.push(`function ${fn.name}(${fn.params}) {\n${bodyNorm}\n}`)
     }
     if (bodyCode.trim()) parts.push(bodyCode.trim())
@@ -502,41 +526,78 @@ function packEntry(entry) {
         fs.writeFileSync(dest, depCode)
     }
 
-    // 复制附属数据资源
+    // 复制附属数据资源（站内页从源码目录解析，下载例从 docs 解析；兼容 assets 子目录）
     const assetFiles = []
     for (const asset of entry.assets) {
-        const srcAsset = path.join(DOCS_DIR, asset)
-        const destAsset = path.join(stageRoot, "assets", path.basename(asset))
-        if (!fs.existsSync(srcAsset)) throw new Error(`用例 ${entry.id} 附属资源不存在：${asset}`)
+        const base = path.basename(asset)
+        const candidates = [
+            path.join(sourceRoot, "assets", base),
+            path.join(sourceRoot, asset),
+            path.join(DOCS_DIR, asset)
+        ]
+        const srcAsset = candidates.find(p => fs.existsSync(p))
+        const destAsset = path.join(stageRoot, "assets", base)
+        if (!srcAsset) throw new Error(`用例 ${entry.id} 附属资源不存在：${asset}`)
         ensureDir(path.dirname(destAsset))
         fs.copyFileSync(srcAsset, destAsset)
-        assetFiles.push(`assets/${path.basename(asset)}`)
+        assetFiles.push(`assets/${base}`)
     }
 
-    // 生成 index.html（运行库由 package.json 声明，随 npm 安装引入，不在此处注入 CDN）
+    // index.html：webpack 模板（挂载点 DOM），bundle 由 HtmlWebpackPlugin 注入，不内联脚本
     const html = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>${entry.title}</title>
-    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
 ${template}
-
-<script type="module">
-${code}
-</script>
 </body>
 </html>
 `
 
-    // 写入包内页面文件
+    // index.js：webpack 入口，先引入样式源码，再接用例逻辑
+    const entryJs = (scssSource ? 'import "./index.scss";\n\n' : "") + code
+
+    // 写入包内工程文件
     fs.writeFileSync(path.join(stageRoot, "index.html"), html)
-    fs.writeFileSync(path.join(stageRoot, "index.js"), code)
+    fs.writeFileSync(path.join(stageRoot, "index.js"), entryJs)
     fs.writeFileSync(path.join(stageRoot, "index.scss"), scssSource)
     if (css) fs.writeFileSync(path.join(stageRoot, "index.css"), css)
+
+    // webpack 配置：入口 index.js，scss 经 sass/css-loader 编译，HtmlWebpackPlugin 注入 bundle
+    const webpackConfig = `const path = require("path");
+const HtmlWebpackPlugin = require("html-webpack-plugin");
+
+module.exports = (env, argv) => ({
+    mode: argv.mode || "development",
+    entry: "./index.js",
+    output: {
+        path: path.join(__dirname, "dist"),
+        filename: "bundle.js",
+        clean: true
+    },
+    module: {
+        rules: [
+            { test: /\\.scss$/, use: ["style-loader", "css-loader", "sass-loader"] }
+        ]
+    },
+    plugins: [
+        new HtmlWebpackPlugin({
+            template: "./index.html",
+            title: ${JSON.stringify(entry.title)}
+        })
+    ],
+    devServer: {
+        static: "./dist",
+        port: 8080,
+        hot: true,
+        open: true
+    }
+});
+`
+    fs.writeFileSync(path.join(stageRoot, "webpack.config.js"), webpackConfig)
 
     // package.json：清单登记库 + 源码实际导入且注册表可解析的裸包（含子入口）
     const dependencies = {}
@@ -555,7 +616,12 @@ ${code}
         version: entry.version,
         private: true,
         description: entry.desc,
-        dependencies
+        scripts: {
+            dev: "webpack serve --mode development",
+            build: "webpack --mode production"
+        },
+        dependencies,
+        devDependencies: { ...BUILD_DEPS }
     }
     fs.writeFileSync(path.join(stageRoot, "package.json"), JSON.stringify(pkg, null, 2))
 
@@ -566,7 +632,7 @@ ${code}
 
 ${entry.desc}
 
-## 运行方式
+## 快速开始
 
 1. 安装依赖：
 
@@ -574,19 +640,30 @@ ${entry.desc}
 npm install
 \`\`\`
 
-2. 将本用例接入你自己的前端工程运行。\`index.js\` 内为标准 ES Module 导入，所依赖的库见 \`package.json\` 的 \`dependencies\`，按你工程常用的方式引入并启动即可。
+2. 启动开发服务器（默认 http://localhost:8080，自动打开页面）：
+
+\`\`\`bash
+npm run dev
+\`\`\`
+
+3. 生产构建（产物输出到 \`dist/bundle.js\`）：
+
+\`\`\`bash
+npm run build
+\`\`\`
 
 ## 目录结构
 
 | 文件 | 说明 |
 | --- | --- |
-| index.html | 页面挂载点 |
-| index.css | 由 index.scss 编译的样式产物 |
-| index.scss | 样式源码，可二次修改后重新编译 |
-| index.js | 用例逻辑源码 |
+| index.html | 页面挂载点（HtmlWebpackPlugin 模板） |
+| index.js | webpack 入口：样式引入 + 用例逻辑 |
+| index.scss | 样式源码，可二次修改后由 sass-loader 编译 |
+| index.css | 由 index.scss 预编译的样式参考产物 |
+| webpack.config.js | webpack 构建与开发服务器配置 |
 ${assetFiles.map(f => `| ${f} | 附属数据资源 |`).join("\n")}
 ${libLines}
-| package.json | 依赖版本声明 |
+| package.json | 依赖与脚本声明 |
 ${entry.readmeExtra || ""}
 
 ## 运行依赖
@@ -595,7 +672,7 @@ ${entry.readmeExtra || ""}
 | --- | --- |
 ${depLines}
 
-> 依赖版本以 \`package.json\` 为准；在你自己的工程中安装后即可按标准 import 语句引入。
+> 运行库版本以 \`package.json\` 的 \`dependencies\` 为准；构建工具见 \`devDependencies\`。
 `
     fs.writeFileSync(path.join(stageRoot, "README.md"), readme)
 
@@ -610,6 +687,7 @@ ${depLines}
     const fileList = [...new Set([
         "index.html", "index.js", "index.scss",
         ...(css ? ["index.css"] : []),
+        "webpack.config.js",
         "package.json", "README.md",
         ...assetFiles,
         ...deps.values()
@@ -654,8 +732,6 @@ function main() {
             tags: entry.tags,
             runRoute: entry.runRoute,
             version: entry.version,
-            updatedAt: entry.updatedAt,
-            downloads: entry.downloads,
             featured: entry.featured,
             packaged: entry.packaged && !!pkg,
             zip: pkg ? pkg.zip : null,
