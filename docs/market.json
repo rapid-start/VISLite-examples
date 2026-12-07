@@ -84,7 +84,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3
+        "sizeKB": 3.1
       },
       {
         "name": "index.scss",
@@ -108,7 +108,7 @@
       },
       {
         "name": "assets/flare.json",
-        "sizeKB": 11.7
+        "sizeKB": 12.1
       }
     ],
     "changelog": [
@@ -147,7 +147,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.7
+        "sizeKB": 1.8
       },
       {
         "name": "index.scss",
@@ -206,7 +206,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.7
+        "sizeKB": 2.8
       },
       {
         "name": "index.scss",
@@ -230,7 +230,7 @@
       },
       {
         "name": "assets/flare.json",
-        "sizeKB": 11.7
+        "sizeKB": 12.1
       }
     ],
     "changelog": [
@@ -320,7 +320,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/ring-simple-1.0.0.zip",
-    "sizeKB": 5.3,
+    "sizeKB": 5.4,
     "files": [
       {
         "name": "index.html",
@@ -328,11 +328,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 6.1
+        "sizeKB": 6.3
       },
       {
         "name": "index.scss",
-        "sizeKB": 1.4
+        "sizeKB": 1.5
       },
       {
         "name": "index.css",
@@ -379,7 +379,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/line-simple-1.0.0.zip",
-    "sizeKB": 2.8,
+    "sizeKB": 2.9,
     "files": [
       {
         "name": "index.html",
@@ -497,7 +497,7 @@
     "featured": true,
     "packaged": true,
     "zip": "./downloads/h2o-1.0.0.zip",
-    "sizeKB": 10.1,
+    "sizeKB": 10.2,
     "files": [
       {
         "name": "index.html",
@@ -505,7 +505,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.5
+        "sizeKB": 3.6
       },
       {
         "name": "index.scss",
@@ -528,35 +528,35 @@
         "sizeKB": 1.8
       },
       {
-        "name": "tools/geometry/index.js",
-        "sizeKB": 6
+        "name": "tools\\geometry\\index.js",
+        "sizeKB": 6.2
       },
       {
-        "name": "tools/geometry/tool/circle.js",
+        "name": "tools\\geometry\\tool\\circle.js",
         "sizeKB": 0.5
       },
       {
-        "name": "tools/geometry/prism-horizontal.js",
+        "name": "tools\\geometry\\prism-horizontal.js",
         "sizeKB": 1.2
       },
       {
-        "name": "tools/geometry/prism-vertical.js",
-        "sizeKB": 1.6
+        "name": "tools\\geometry\\prism-vertical.js",
+        "sizeKB": 1.7
       },
       {
-        "name": "tools/geometry/sphere-fragment.js",
+        "name": "tools\\geometry\\sphere-fragment.js",
         "sizeKB": 1.1
       },
       {
-        "name": "tools/mergeOption.js",
+        "name": "tools\\mergeOption.js",
         "sizeKB": 0.2
       },
       {
-        "name": "tools/geometry/tool/rotateLine.js",
-        "sizeKB": 1.3
+        "name": "tools\\geometry\\tool\\rotateLine.js",
+        "sizeKB": 1.4
       },
       {
-        "name": "tools/geometry/tool/triangles.js",
+        "name": "tools\\geometry\\tool\\triangles.js",
         "sizeKB": 1
       }
     ],
@@ -588,7 +588,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/sankey-1.0.0.zip",
-    "sizeKB": 6.2,
+    "sizeKB": 6.8,
     "files": [
       {
         "name": "index.html",
@@ -596,7 +596,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.6
+        "sizeKB": 2.7
       },
       {
         "name": "index.scss",
@@ -616,15 +616,19 @@
       },
       {
         "name": "README.md",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "assets/sankey.json",
-        "sizeKB": 6.9
+        "sizeKB": 7
+      },
+      {
+        "name": "tools\\fetchData.js",
+        "sizeKB": 0.8
       },
       {
         "name": "toSankeyImageData.js",
-        "sizeKB": 3.7
+        "sizeKB": 3.9
       }
     ],
     "changelog": [
@@ -667,7 +671,7 @@
       },
       {
         "name": "index.scss",
-        "sizeKB": 2.1
+        "sizeKB": 2.3
       },
       {
         "name": "index.css",
@@ -714,7 +718,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/ring3d-1.0.0.zip",
-    "sizeKB": 5.4,
+    "sizeKB": 5.5,
     "files": [
       {
         "name": "index.html",
@@ -722,7 +726,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 5.5
+        "sizeKB": 5.7
       },
       {
         "name": "index.scss",
@@ -745,11 +749,11 @@
         "sizeKB": 1.1
       },
       {
-        "name": "tools/to3dColor.js",
-        "sizeKB": 0.5
+        "name": "tools\\to3dColor.js",
+        "sizeKB": 0.6
       },
       {
-        "name": "tools/getStyles.js",
+        "name": "tools\\getStyles.js",
         "sizeKB": 0.4
       }
     ],
@@ -785,11 +789,11 @@
     "files": [
       {
         "name": "index.html",
-        "sizeKB": 2.1
+        "sizeKB": 2.2
       },
       {
         "name": "index.js",
-        "sizeKB": 0.6
+        "sizeKB": 0.7
       },
       {
         "name": "index.scss",
@@ -845,7 +849,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/zoom-line-1.0.0.zip",
-    "sizeKB": 5.7,
+    "sizeKB": 5.8,
     "files": [
       {
         "name": "index.html",
@@ -853,7 +857,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 11.9
+        "sizeKB": 12.2
       },
       {
         "name": "index.scss",
@@ -916,11 +920,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.5
+        "sizeKB": 4.6
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.7
+        "sizeKB": 0.8
       },
       {
         "name": "index.css",
@@ -939,11 +943,11 @@
         "sizeKB": 1.1
       },
       {
-        "name": "tools/offsetValue.js",
+        "name": "tools\\offsetValue.js",
         "sizeKB": 0.6
       },
       {
-        "name": "tools/isMobile.js",
+        "name": "tools\\isMobile.js",
         "sizeKB": 0.1
       }
     ],
@@ -984,11 +988,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 5.3
+        "sizeKB": 5.4
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -1007,7 +1011,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -1108,7 +1112,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.5
+        "sizeKB": 4.6
       },
       {
         "name": "index.scss",
@@ -1131,7 +1135,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -1173,11 +1177,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.9
+        "sizeKB": 2
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.6
+        "sizeKB": 0.7
       },
       {
         "name": "index.css",
@@ -1197,7 +1201,7 @@
       },
       {
         "name": "assets/box.obj",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "assets/box.mtl",
@@ -1418,11 +1422,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.6
+        "sizeKB": 1.7
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.1
+        "sizeKB": 0.2
       },
       {
         "name": "index.css",
@@ -1469,7 +1473,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/hc-bar-basic-1.0.0.zip",
-    "sizeKB": 3.2,
+    "sizeKB": 3.3,
     "files": [
       {
         "name": "index.html",
@@ -1663,6 +1667,183 @@
       {
         "name": "index.css",
         "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "h5charts 在线预览示例，纳入市场预打包"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hc-line-basic",
+    "title": "多系列趋势折线",
+    "desc": "双系列时间趋势对比，拐点标记与图例切换",
+    "cover": "./covers/hc-line-basic.webp",
+    "category": "折线",
+    "libs": [
+      "h5charts"
+    ],
+    "tags": [
+      "趋势",
+      "时序"
+    ],
+    "runRoute": "/hc-line-basic",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/hc-line-basic-1.0.0.zip",
+    "sizeKB": 3.3,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 0.8
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.2
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "h5charts 在线预览示例，纳入市场预打包"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hc-line-area",
+    "title": "平滑面积折线",
+    "desc": "smooth 平滑曲线 + areaStyle 面积填充",
+    "cover": "./covers/hc-line-area.webp",
+    "category": "折线",
+    "libs": [
+      "h5charts"
+    ],
+    "tags": [
+      "面积",
+      "平滑"
+    ],
+    "runRoute": "/hc-line-area",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/hc-line-area-1.0.0.zip",
+    "sizeKB": 3.2,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 0.8
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.2
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "h5charts 在线预览示例，纳入市场预打包"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hc-line-dual-axis",
+    "title": "双 Y 轴柱线组合",
+    "desc": "柱体 + 折线共用类目轴，左右双数值轴",
+    "cover": "./covers/hc-line-dual-axis.webp",
+    "category": "组合",
+    "libs": [
+      "h5charts"
+    ],
+    "tags": [
+      "双轴",
+      "柱线"
+    ],
+    "runRoute": "/hc-line-dual-axis",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/hc-line-dual-axis-1.0.0.zip",
+    "sizeKB": 3.5,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 1
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.2
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.2
       },
       {
         "name": "webpack.config.js",

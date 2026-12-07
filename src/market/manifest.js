@@ -943,5 +943,107 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "hc-line-basic",
+        "title": "多系列趋势折线",
+        "desc": "双系列时间趋势对比，拐点标记与图例切换",
+        "cover": "./covers/hc-line-basic.webp",
+        "category": "折线",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "趋势",
+            "时序"
+        ],
+        "runRoute": "/hc-line-basic",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-line-area",
+        "title": "平滑面积折线",
+        "desc": "smooth 平滑曲线 + areaStyle 面积填充",
+        "cover": "./covers/hc-line-area.webp",
+        "category": "折线",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "面积",
+            "平滑"
+        ],
+        "runRoute": "/hc-line-area",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-line-dual-axis",
+        "title": "双 Y 轴柱线组合",
+        "desc": "柱体 + 折线共用类目轴，左右双数值轴",
+        "cover": "./covers/hc-line-dual-axis.webp",
+        "category": "组合",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "双轴",
+            "柱线"
+        ],
+        "runRoute": "/hc-line-dual-axis",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

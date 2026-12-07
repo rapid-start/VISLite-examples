@@ -1,4 +1,4 @@
-"use strict";(self.webpackChunkvislite_examples=self.webpackChunkvislite_examples||[]).push([[751],{2751:(t,i,e)=>{e.d(i,{Hl:()=>Y,Mt:()=>Z,V$:()=>p,V6:()=>_,bU:()=>$,e$:()=>a,hp:()=>K,kn:()=>s,nF:()=>et});
+"use strict";(self.webpackChunkvislite_examples=self.webpackChunkvislite_examples||[]).push([[119],{3119:(t,i,e)=>{e.d(i,{Hl:()=>Y,Mt:()=>Z,V$:()=>p,V6:()=>_,bU:()=>$,e$:()=>a,hp:()=>K,kn:()=>s,nF:()=>et});
 /*!
 * VISLite JavaScript Library v2.0.0-next.3
 * git+https://github.com/oi-contrib/VISLite.git

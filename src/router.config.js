@@ -46,6 +46,15 @@ export default defineRouter({
         path: "/hc-bar-negative",
         component: () => import("./pages/hc-bar-negative/index.js"),    },
 {
+        path: "/hc-line-basic",
+        component: () => import("./pages/hc-line-basic/index.js"),    },
+{
+        path: "/hc-line-area",
+        component: () => import("./pages/hc-line-area/index.js"),    },
+{
+        path: "/hc-line-dual-axis",
+        component: () => import("./pages/hc-line-dual-axis/index.js"),    },
+{
         path: "/h2o",
         component: () => import("./pages/h2o/index.js"),
     },

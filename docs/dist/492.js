@@ -1,4 +1,4 @@
-"use strict";(self.webpackChunkvislite_examples=self.webpackChunkvislite_examples||[]).push([[504],{504:(t,e,i)=>{i.d(e,{A:()=>lt});var n=i(2751);
+"use strict";(self.webpackChunkvislite_examples=self.webpackChunkvislite_examples||[]).push([[492],{1492:(t,e,i)=>{i.d(e,{A:()=>lt});var n=i(3119);
 /*!
  * @vislite/renderer3d v0.1.0-alpha.1
  * git+https://github.com/oi-contrib/vislite-plugin-renderer3d.git
