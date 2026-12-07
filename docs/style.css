@@ -1,9 +1,64 @@
 body {
     margin: 0;
+    background-color: var(--bg);
 }
 
 * {
     box-sizing: border-box;
+}
+
+/* ========== 三态主题 Token（dark 默认 / light / system） ========== */
+:root {
+    --bg: #0b1220;
+    --bg-soft: #0f1729;
+    --surface: #141e33;
+    --surface-2: #1b2740;
+    --border: #24334f;
+    --header-border: #1f2c46;
+    --text: #e6edf7;
+    --text-2: #8296b3;
+    --text-3: #5d7188;
+    --accent: #22d3ee;
+    --accent-2: #3b82f6;
+    --header-bg: #0d1526;
+    --thumb-bg: #0f1a2e;
+    --shadow: 0 12px 30px rgba(2, 8, 20, 0.5);
+}
+
+html[data-theme="light"] {
+    --bg: #f4f7fb;
+    --bg-soft: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #eef3f9;
+    --border: #e2e8f0;
+    --header-border: #e2e8f0;
+    --text: #1f2d3d;
+    --text-2: #5d7188;
+    --text-3: #8296b3;
+    --accent: #0891b2;
+    --accent-2: #2563eb;
+    --header-bg: #ffffff;
+    --thumb-bg: #f2f6fb;
+    --shadow: 0 10px 28px rgba(28, 50, 80, 0.10);
+}
+
+@media (prefers-color-scheme: light) {
+    html[data-theme="system"] {
+        --bg: #f4f7fb;
+        --bg-soft: #ffffff;
+        --surface: #ffffff;
+        --surface-2: #eef3f9;
+        --border: #e2e8f0;
+        --header-border: #e2e8f0;
+        --text: #1f2d3d;
+        --text-2: #5d7188;
+        --text-3: #8296b3;
+        --accent: #0891b2;
+        --accent-2: #2563eb;
+        --header-bg: #ffffff;
+        --thumb-bg: #f2f6fb;
+        --shadow: 0 10px 28px rgba(28, 50, 80, 0.10);
+    }
 }
 
 .dialog-example {
@@ -72,4 +127,8 @@ body {
             }
         }
     }
+}
+/* hidden 属性兜底：避免组件内 display 样式覆盖 UA 的 display:none */
+[hidden] {
+    display: none !important;
 }

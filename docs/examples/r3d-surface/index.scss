@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+}
+
+.surface-page {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background: #0f1729;
+
+    .stage {
+        position: absolute;
+        inset: 0;
+        cursor: grab;
+
+        &:active {
+            cursor: grabbing;
+        }
+    }
+
+    .toggle {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        padding: 8px 14px;
+        border-radius: 8px;
+        border: 1px solid #24334f;
+        background: #1b2740;
+        color: #e6edf7;
+        font-size: 13px;
+        cursor: pointer;
+        z-index: 2;
+
+        &:hover {
+            border-color: #3b82f6;
+            color: #22d3ee;
+        }
+    }
+}

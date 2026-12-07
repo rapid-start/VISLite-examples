@@ -1,0 +1,35 @@
+<section class='market' role='main'>
+    <header class='hero'>
+        <span class='eyebrow'><i></i>清单驱动 · 下载 ZIP 本地独立运行 · 原生 HTML/CSS/JS</span>
+        <h1>VISLite 系列用例 + 图表市场</h1>
+        <p class='hero-sub'>汇总 VISLite 及相关产品的快速上手指例：每个用例均可下载 ZIP 本地独立运行（附带 SCSS 源码与接入说明），框架无关，可在 Zipaper / Vue / React / 普通 HTML 等任意项目中接入。</p>
+        <div class='chips' id='market-chips'></div>
+    </header>
+
+    <div class='toolbar'>
+        <div class='search-row'>
+            <div class='search-box'>
+                <input id='market-search' type='text' placeholder='搜索用例名称、描述、标签、图表类型' autocomplete='off'>
+                <button id='market-search-btn' type='button'>搜索</button>
+            </div>
+            <span class='result-count' id='market-count'></span>
+        </div>
+
+        <div class='catbar' id='market-cats' role='tablist'></div>
+
+        <div class='option-row'>
+            <div class='sort-tabs' id='market-sort' role='tablist'>
+                <button type='button' class='on' data-sort='date'>最新上架</button>
+            </div>
+            <label class='filter'><input type='checkbox' data-filter='featured'> 精选</label>
+            <label class='filter'><input type='checkbox' data-filter='packaged'> 可下载 ZIP</label>
+            <label class='filter'><input type='checkbox' data-filter='three-d'> 3D 场景</label>
+        </div>
+    </div>
+
+    <div class='grid' id='market-grid' role='list'></div>
+    <div class='empty' id='market-empty' hidden>
+        <p>没有匹配的用例，换个关键词或筛选条件试试。</p>
+    </div>
+</section>
+<router></router>

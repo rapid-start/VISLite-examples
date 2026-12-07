@@ -7,7 +7,7 @@ createApp(App)
     .use({
         install(Zipaper) {
             Zipaper.prototype.toWelcome = function () {
-                this.$goto("/welcome")
+                this.$goto("/market")
             }
         }
     })

@@ -1,0 +1,77 @@
+<section class='detail' role='main'>
+    <nav class='breadcrumb' aria-label='面包屑'>
+        <a href='javascript:void(0)' data-act='back'>市场</a>
+        <span class='sep'>/</span>
+        <span id='bc-category'></span>
+        <span class='sep'>/</span>
+        <span id='bc-title'></span>
+    </nav>
+
+    <div class='layout'>
+        <div class='main'>
+            <div class='cover-wrap'>
+                <img id='detail-cover' alt='用例封面'>
+            </div>
+
+            <div class='tabs' role='tablist'>
+                <button type='button' class='on' data-tab='overview'>概述</button>
+                <button type='button' data-tab='changelog'>更新记录</button>
+            </div>
+
+            <div class='tab-panel' id='panel-overview'>
+                <p class='desc' id='detail-desc'></p>
+
+                <div class='file-section'>
+                    <h3>文件清单</h3>
+                    <ul id='file-list'></ul>
+                </div>
+            </div>
+
+            <div class='tab-panel' id='panel-changelog' hidden>
+                <ul id='changelog-list'></ul>
+            </div>
+
+            <div class='related'>
+                <h3>相关用例</h3>
+                <div class='related-grid' id='related-grid'></div>
+            </div>
+        </div>
+
+        <aside class='side'>
+            <div class='side-card'>
+                <div class='title-row'>
+                    <h2 id='side-title'></h2>
+                    <span class='badge status' id='side-status'></span>
+                </div>
+
+                <dl class='meta' id='meta-list'></dl>
+
+                <div class='actions'>
+                    <a class='btn primary' id='cta-download' download target='_blank' rel='noopener'>下载 ZIP</a>
+                    <a class='btn' id='cta-run'>在线运行</a>
+                    <a class='btn' id='cta-copy'>复制代码</a>
+                </div>
+
+                <p class='notice' id='side-notice' hidden></p>
+            </div>
+        </aside>
+    </div>
+
+    <div class='detail-empty' id='detail-empty' hidden>
+        <p>未找到该用例。</p>
+        <button type='button' data-act='back'>返回市场</button>
+    </div>
+</section>
+
+<div class='preview-mask' id='preview-mask' hidden>
+    <div class='preview-dialog' role='dialog' aria-modal='true'>
+        <div class='preview-head'>
+            <span class='preview-title' id='preview-title'></span>
+            <button type='button' class='preview-close' id='preview-close' aria-label='关闭预览'>×</button>
+        </div>
+        <div class='preview-body'>
+            <iframe id='preview-frame' title='在线预览' allow='fullscreen; webgl; webxr; autoplay'></iframe>
+        </div>
+    </div>
+</div>
+<router></router>

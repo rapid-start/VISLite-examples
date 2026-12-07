@@ -1,0 +1,8 @@
+# 立方体材质库
+newmtl side
+Kd 0.22 0.83 0.93
+d 1.0
+
+newmtl top
+Kd 0.98 0.45 0.09
+d 1.0

@@ -2,8 +2,7 @@ import { defineElement } from "zipaper"
 import template from "./index.html"
 import style from "./index.scss"
 
-// import { Canvas } from "vislite";
-import Canvas from "vislite/lib/Canvas/index.es.min";
+import { Canvas } from "vislite";
 
 // import isMobile from "../../tools/isMobile";
 import offsetValue from "../../tools/offsetValue";

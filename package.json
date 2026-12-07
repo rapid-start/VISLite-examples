@@ -4,7 +4,8 @@
   "scripts": {
     "postinstall": "npm run copy:vislite && npm run copy:@vislite/canvas && npm run copy:@vislite/chart && node ./build/install.js",
     "dev": "webpack server --config ./build/webpack.dev.js",
-    "build": "oipage-cli disk -d ./docs/dist && webpack --config ./build/webpack.prod.js",
+    "pack": "node ./build/pack-examples.js",
+    "build": "oipage-cli disk -d ./docs/dist && node ./build/pack-examples.js && webpack --config ./build/webpack.prod.js",
     "copy:vislite": "oipage-cli disk -c ./node_modules/vislite/lib ./docs/cache/vislite -f",
     "copy:@vislite/canvas": "oipage-cli disk -c ./node_modules/@vislite/canvas/dist/canvas.js ./docs/cache/canvas.js -f",
     "copy:@vislite/chart": "oipage-cli disk -c ./node_modules/@vislite/chart/dist/chart.js ./docs/cache/chart.js -f"
@@ -34,6 +35,7 @@
     "@babel/cli": "^7.19.3",
     "@babel/core": "^7.20.5",
     "@babel/preset-env": "^7.20.2",
+    "adm-zip": "^0.6.1",
     "babel-loader": "^9.1.0",
     "css-loader": "^7.1.2",
     "html-webpack-plugin": "^5.5.0",
@@ -43,13 +45,15 @@
     "webpack": "^5.75.0",
     "webpack-cli": "^5.0.1",
     "webpack-dev-server": "^4.11.1",
-    "xhtml-to-json": "^0.1.0"
+    "xhtml-to-json": "^0.2.1"
   },
   "dependencies": {
-    "@vislite/canvas": "^1.1.0",
+    "@vislite/canvas": "^1.2.0-alpha.0",
     "@vislite/chart": "^1.1.0",
+    "@vislite/renderer3d": "^0.1.0-alpha.0",
+    "h5charts": "^1.1.0-alpha.1",
     "pointin": "^0.1.1",
-    "vislite": "^1.9.1",
-    "zipaper": "^0.2.1"
+    "vislite": "^2.0.0-next.3",
+    "zipaper": "^0.5.0"
   }
 }

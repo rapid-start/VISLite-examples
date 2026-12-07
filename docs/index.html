@@ -14,6 +14,18 @@
         window.needCache = !(/^127\.0\.0\.1/.test(host) || /^localhost/.test(host) || host == "");
         
     </script>
+    <script>
+        // 支持 ?theme=dark|light|system 指定初始主题，便于本地自检（兼容 hash 路由后的 query）
+        (function () {
+            var hashQuery = (location.hash.split("?")[1]) || "";
+            var params = new URLSearchParams(location.search.slice(1) + "&" + hashQuery);
+            var mode = params.get("theme");
+            if (mode === "dark" || mode === "light" || mode === "system") {
+                try { localStorage.setItem("vislite-theme", mode); } catch (e) { }
+                document.documentElement.dataset.theme = mode;
+            }
+        })();
+    </script>
     <script defer="defer" src="main.js"></script>
 </head>
 

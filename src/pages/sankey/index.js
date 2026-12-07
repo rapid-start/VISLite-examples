@@ -2,9 +2,7 @@ import { defineElement } from "zipaper"
 import template from "./index.html"
 import style from "./index.scss"
 
-// import { Canvas, getLoopColors } from "vislite";
-import Canvas from "vislite/lib/Canvas/index.es.min";
-import getLoopColors from "vislite/lib/getLoopColors/index.es.min";
+import { Canvas, getLoopColors } from "vislite";
 
 import fetchData from "../../tools/fetchData";
 import toSankeyImageData from "./toSankeyImageData";

@@ -1,4 +1,5 @@
 .app-view {
+    min-height: 100vh;
     padding-top: 50px;
 
     &>.header {
@@ -8,26 +9,29 @@
         height: 50px;
         line-height: 50px;
         width: 100%;
-        border-bottom: 1px solid rgb(232, 232, 232);
+        border-bottom: 1px solid var(--header-border);
         background-repeat: no-repeat;
         background-size: auto 90%;
         background-position: 20px center;
         padding-left: 70px;
         white-space: nowrap;
         z-index: 1;
-        background-color: white;
+        background-color: var(--header-bg);
         box-sizing: border-box;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
 
         &>.tips {
             display: inline-block;
             font-size: 18px;
             vertical-align: bottom;
             font-weight: 800;
-            color: #000000;
+            color: var(--text);
 
             &>a {
                 margin: 0 5px;
-                color: #024691;
+                color: var(--accent-2);
                 text-decoration: none;
 
                 &:hover {
@@ -36,22 +40,57 @@
             }
         }
 
-        &>a {
-            position: absolute;
-            right: 20px;
-            top: 0;
-            line-height: 50px;
-            color: black;
+        &>.header-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding-right: 20px;
+        }
+
+        &>.header-right>a {
+            color: var(--text);
             text-decoration: underline;
             font-size: 15px;
             font-style: italic;
             font-weight: 200;
             cursor: pointer;
-            z-index: 1;
 
             &:hover {
                 font-weight: 800;
             }
+        }
+    }
+}
+
+.theme-seg {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    padding: 3px;
+    border-radius: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+
+    &>button {
+        border: none;
+        background: transparent;
+        color: var(--text-2);
+        font-size: 13px;
+        line-height: 1;
+        padding: 6px 11px;
+        border-radius: 7px;
+        cursor: pointer;
+        white-space: nowrap;
+
+        &:not(.active):hover {
+            color: var(--text);
+        }
+
+        &.active {
+            background: var(--accent-2);
+            color: #fff;
+            font-weight: 600;
+            box-shadow: 0 2px 6px rgba(37, 99, 235, 0.28);
         }
     }
 }

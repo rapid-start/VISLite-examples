@@ -23,6 +23,13 @@
     <div class="right view">
         <iframe id="run-id"></iframe>
     </div>
+    <div id="editor-notfound" class="not-found" style="display:none;">
+        <div class="nf-box">
+            <h3>用例不存在或地址错误</h3>
+            <p>当前示例无法在线预览，请返回用例列表重新选择。</p>
+            <button class="nf-btn" z-on:click="goback">返回列表</button>
+        </div>
+    </div>
     <button class="goback-btn" z-on:click="goback" title="温馨提示：点击我返回用例首页！">
         返回
     </button>
