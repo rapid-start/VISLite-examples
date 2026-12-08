@@ -1215,5 +1215,175 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "hc-map-china",
+        "title": "中国地图热力",
+        "desc": "china + visualMap 区间着色，区域数值分级配色",
+        "cover": "./covers/hc-map-china.webp",
+        "category": "地图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "地图",
+            "热力"
+        ],
+        "runRoute": "/hc-map-china",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 地图在线预览示例，geoJson 走 @datapool CDN"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-map-scatter",
+        "title": "城市散点标注",
+        "desc": "china + points 城市经纬度散点与名称标注",
+        "cover": "./covers/hc-map-scatter.webp",
+        "category": "地图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "地图",
+            "散点"
+        ],
+        "runRoute": "/hc-map-scatter",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 地图在线预览示例，geoJson 走 @datapool CDN"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-map-lines",
+        "title": "城市飞线",
+        "desc": "china + lines 城市间航线弧线与起终点标记",
+        "cover": "./covers/hc-map-lines.webp",
+        "category": "地图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "地图",
+            "飞线"
+        ],
+        "runRoute": "/hc-map-lines",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 地图在线预览示例，geoJson 走 @datapool CDN"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-map-jiangsu",
+        "title": "江苏省级热力",
+        "desc": "jiangsu + visualMap 省内地市数值分级",
+        "cover": "./covers/hc-map-jiangsu.webp",
+        "category": "地图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "地图",
+            "省级"
+        ],
+        "runRoute": "/hc-map-jiangsu",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 地图在线预览示例，geoJson 走 @datapool CDN"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-map-hk",
+        "title": "香港地图",
+        "desc": "hk 区域轮廓与分区配色演示",
+        "cover": "./covers/hc-map-hk.webp",
+        "category": "地图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "地图",
+            "HK"
+        ],
+        "runRoute": "/hc-map-hk",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 地图在线预览示例，geoJson 走 @datapool CDN"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

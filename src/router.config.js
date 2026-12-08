@@ -70,6 +70,21 @@ export default defineRouter({
         path: "/hc-pie-rose",
         component: () => import("./pages/hc-pie-rose/index.js"),    },
 {
+        path: "/hc-map-china",
+        component: () => import("./pages/hc-map-china/index.js"),    },
+{
+        path: "/hc-map-scatter",
+        component: () => import("./pages/hc-map-scatter/index.js"),    },
+{
+        path: "/hc-map-lines",
+        component: () => import("./pages/hc-map-lines/index.js"),    },
+{
+        path: "/hc-map-jiangsu",
+        component: () => import("./pages/hc-map-jiangsu/index.js"),    },
+{
+        path: "/hc-map-hk",
+        component: () => import("./pages/hc-map-hk/index.js"),    },
+{
         path: "/h2o",
         component: () => import("./pages/h2o/index.js"),
     },
