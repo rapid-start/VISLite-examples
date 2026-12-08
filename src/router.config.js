@@ -100,6 +100,22 @@ export default defineRouter({
         path: "/hc-3d-voxel",
         component: () => import("./pages/hc-3d-voxel/index.js"),    },
 {
+        path: "/hc-3d-mesh",
+        component: () => import("./pages/hc-3d-mesh/index.js"),    },
+{
+        path: "/hc-3d-vector",
+        component: () => import("./pages/hc-3d-vector/index.js"),    },
+{
+        path: "/hc-3d-torus",
+        component: () => import("./pages/hc-3d-torus/index.js"),    },
+{
+        path: "/hc-3d-funnel",
+        component: () => import("./pages/hc-3d-funnel/index.js"),    },
+{
+        path: "/hc-custom-series",
+        component: () => import("./pages/hc-custom-series/index.js"),
+    },
+{
         path: "/h2o",
         component: () => import("./pages/h2o/index.js"),
     },

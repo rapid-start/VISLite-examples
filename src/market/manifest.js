@@ -1555,5 +1555,175 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "hc-3d-mesh",
+        "title": "波浪网格模型",
+        "desc": "mesh3D 网格面片波形模型",
+        "cover": "./covers/hc-3d-mesh.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "mesh3D"
+        ],
+        "runRoute": "/hc-3d-mesh",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-vector",
+        "title": "向量场箭头",
+        "desc": "vector3D 空间向量箭头场方向强度",
+        "cover": "./covers/hc-3d-vector.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "vector3D"
+        ],
+        "runRoute": "/hc-3d-vector",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-torus",
+        "title": "环面",
+        "desc": "torus3D 圆环环面几何展示",
+        "cover": "./covers/hc-3d-torus.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "torus3D"
+        ],
+        "runRoute": "/hc-3d-torus",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-funnel",
+        "title": "3D 漏斗",
+        "desc": "funnel3D 立体分层转化漏斗",
+        "cover": "./covers/hc-3d-funnel.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "funnel3D"
+        ],
+        "runRoute": "/hc-3d-funnel",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-custom-series",
+        "title": "自定义系列绘制",
+        "desc": "custom 自定义图形/标签绘制，混合柱线与自绘元素",
+        "cover": "./covers/hc-custom-series.webp",
+        "category": "自定义",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "custom",
+            "自绘"
+        ],
+        "runRoute": "/hc-custom-series",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]
