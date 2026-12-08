@@ -55,6 +55,21 @@ export default defineRouter({
         path: "/hc-line-dual-axis",
         component: () => import("./pages/hc-line-dual-axis/index.js"),    },
 {
+        path: "/hc-scatter-basic",
+        component: () => import("./pages/hc-scatter-basic/index.js"),    },
+{
+        path: "/hc-scatter-bubble",
+        component: () => import("./pages/hc-scatter-bubble/index.js"),    },
+{
+        path: "/hc-pie-basic",
+        component: () => import("./pages/hc-pie-basic/index.js"),    },
+{
+        path: "/hc-pie-donut",
+        component: () => import("./pages/hc-pie-donut/index.js"),    },
+{
+        path: "/hc-pie-rose",
+        component: () => import("./pages/hc-pie-rose/index.js"),    },
+{
         path: "/h2o",
         component: () => import("./pages/h2o/index.js"),
     },

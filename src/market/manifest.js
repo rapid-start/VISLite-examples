@@ -1045,5 +1045,175 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "hc-scatter-basic",
+        "title": "散点分布",
+        "desc": "二维分布散点，点大小颜色映射第三变量",
+        "cover": "./covers/hc-scatter-basic.webp",
+        "category": "散点",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "分布",
+            "二维"
+        ],
+        "runRoute": "/hc-scatter-basic",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-scatter-bubble",
+        "title": "气泡图",
+        "desc": "三变量气泡：位置 + 气泡尺寸，气泡描边",
+        "cover": "./covers/hc-scatter-bubble.webp",
+        "category": "散点",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "气泡",
+            "三变量"
+        ],
+        "runRoute": "/hc-scatter-bubble",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-pie-basic",
+        "title": "基础饼图",
+        "desc": "多扇区占比，配色循环与扇区标签",
+        "cover": "./covers/hc-pie-basic.webp",
+        "category": "饼图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "占比",
+            "扇区"
+        ],
+        "runRoute": "/hc-pie-basic",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-pie-donut",
+        "title": "环形饼图",
+        "desc": "中空环形占比，中心可放汇总指标",
+        "cover": "./covers/hc-pie-donut.webp",
+        "category": "环图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "环形",
+            "中空"
+        ],
+        "runRoute": "/hc-pie-donut",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-pie-rose",
+        "title": "南丁格尔玫瑰",
+        "desc": "玫瑰半径映射数值，扇区等角展开",
+        "cover": "./covers/hc-pie-rose.webp",
+        "category": "饼图",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "玫瑰",
+            "极坐标"
+        ],
+        "runRoute": "/hc-pie-rose",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]
