@@ -1385,5 +1385,175 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "hc-3d-bar",
+        "title": "3D 柱状阵",
+        "desc": "bar3D 三维柱阵，x/y/z 三轴高度映射",
+        "cover": "./covers/hc-3d-bar.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "bar3D"
+        ],
+        "runRoute": "/hc-3d-bar",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-scatter",
+        "title": "3D 散点云",
+        "desc": "scatter3D 空间散点云，颜色/尺寸映射",
+        "cover": "./covers/hc-3d-scatter.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "scatter3D"
+        ],
+        "runRoute": "/hc-3d-scatter",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-surface",
+        "title": "参数地形曲面",
+        "desc": "surface3D 双峰地形曲面，分段着色",
+        "cover": "./covers/hc-3d-surface.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "surface3D"
+        ],
+        "runRoute": "/hc-3d-surface",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-line",
+        "title": "3D 空间轨迹",
+        "desc": "line3D 三维空间曲线轨迹连线",
+        "cover": "./covers/hc-3d-line.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "line3D"
+        ],
+        "runRoute": "/hc-3d-line",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "hc-3d-voxel",
+        "title": "体素密度",
+        "desc": "voxel3D 立方体素阵列密度可视化",
+        "cover": "./covers/hc-3d-voxel.webp",
+        "category": "3D 场景",
+        "libs": [
+            "h5charts"
+        ],
+        "tags": [
+            "WebGL",
+            "voxel3D"
+        ],
+        "runRoute": "/hc-3d-voxel",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "h5charts 在线预览示例，纳入市场预打包"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

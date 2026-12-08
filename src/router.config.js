@@ -85,6 +85,21 @@ export default defineRouter({
         path: "/hc-map-hk",
         component: () => import("./pages/hc-map-hk/index.js"),    },
 {
+        path: "/hc-3d-bar",
+        component: () => import("./pages/hc-3d-bar/index.js"),    },
+{
+        path: "/hc-3d-scatter",
+        component: () => import("./pages/hc-3d-scatter/index.js"),    },
+{
+        path: "/hc-3d-surface",
+        component: () => import("./pages/hc-3d-surface/index.js"),    },
+{
+        path: "/hc-3d-line",
+        component: () => import("./pages/hc-3d-line/index.js"),    },
+{
+        path: "/hc-3d-voxel",
+        component: () => import("./pages/hc-3d-voxel/index.js"),    },
+{
         path: "/h2o",
         component: () => import("./pages/h2o/index.js"),
     },
