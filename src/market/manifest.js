@@ -2714,5 +2714,77 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "pi-hit-shapes",
+        "title": "几何图形命中检测",
+        "desc": "圆形/矩形/多边形/扇形环四类区域，指针移动实时判定归属并高亮",
+        "cover": "./covers/pi-hit-shapes.webp",
+        "category": "命中检测",
+        "libs": [
+            "pointin"
+        ],
+        "tags": [
+            "pointin",
+            "几何",
+            "命中",
+            "hover"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/pi-hit-shapes",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "circle/rect/polygon/arc 四类命中与 hover 高亮"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "pi-pick-region",
+        "title": "点击区域选中",
+        "desc": "点击图形用 PointIn 判定归属，选中态持久化，再点或点空白取消",
+        "cover": "./covers/pi-pick-region.webp",
+        "category": "命中检测",
+        "libs": [
+            "pointin"
+        ],
+        "tags": [
+            "pointin",
+            "几何",
+            "命中",
+            "点击"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/pi-pick-region",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "click 命中判定 + 选中态持久化与取消"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

@@ -4780,5 +4780,127 @@
         ]
       }
     ]
+  },
+  {
+    "id": "pi-hit-shapes",
+    "title": "几何图形命中检测",
+    "desc": "圆形/矩形/多边形/扇形环四类区域，指针移动实时判定归属并高亮",
+    "cover": "./covers/pi-hit-shapes.webp",
+    "category": "命中检测",
+    "libs": [
+      "pointin"
+    ],
+    "tags": [
+      "pointin",
+      "几何",
+      "命中",
+      "hover"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/pi-hit-shapes-1.0.0.zip",
+    "sizeKB": 4.5,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 3
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "circle/rect/polygon/arc 四类命中与 hover 高亮"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pi-pick-region",
+    "title": "点击区域选中",
+    "desc": "点击图形用 PointIn 判定归属，选中态持久化，再点或点空白取消",
+    "cover": "./covers/pi-pick-region.webp",
+    "category": "命中检测",
+    "libs": [
+      "pointin"
+    ],
+    "tags": [
+      "pointin",
+      "几何",
+      "命中",
+      "点击"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/pi-pick-region-1.0.0.zip",
+    "sizeKB": 4.2,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 2.4
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "click 命中判定 + 选中态持久化与取消"
+        ]
+      }
+    ]
   }
 ]

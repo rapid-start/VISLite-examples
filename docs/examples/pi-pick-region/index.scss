@@ -1,0 +1,25 @@
+body {
+    margin: 0;
+}
+
+.pi-pick-region {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background: #f4f7fb;
+}
+
+.status {
+    font: 14px / 1.6 -apple-system, "PingFang SC", sans-serif;
+    color: #334155;
+}
+
+#stage {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+}
