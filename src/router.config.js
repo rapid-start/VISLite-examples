@@ -79,6 +79,18 @@ export default defineRouter({
         component: () => import("./pages/r3d-ortho/index.js"),
     },
 {
+        path: "/vl-svg-painter",
+        component: () => import("./pages/vl-svg-painter/index.js"),
+    },
+{
+        path: "/vl-bar-layout",
+        component: () => import("./pages/vl-bar-layout/index.js"),
+    },
+{
+        path: "/vl-pie-solid",
+        component: () => import("./pages/vl-pie-solid/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {

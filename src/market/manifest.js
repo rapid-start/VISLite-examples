@@ -2145,5 +2145,110 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "vl-svg-painter",
+        "title": "SVG 画笔基础",
+        "desc": "SVG 矢量画笔：矩形、圆、路径、文字、线性渐变与点击事件",
+        "cover": "./covers/vl-svg-painter.webp",
+        "category": "交互",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "SVG",
+            "画笔",
+            "渐变"
+        ],
+        "runRoute": "/vl-svg-painter",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "SVG 板型绘制、渐变填充与事件绑定"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "vl-bar-layout",
+        "title": "二维分组柱状",
+        "desc": "BarLayout 分组柱布局，系列配色与柱体坐标由布局器计算",
+        "cover": "./covers/vl-bar-layout.webp",
+        "category": "柱状",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "BarLayout",
+            "分组柱",
+            "配色"
+        ],
+        "runRoute": "/vl-bar-layout",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "BarLayout 二维分组柱与循环配色"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "vl-pie-solid",
+        "title": "实心饼图与引导线",
+        "desc": "PieLayout 实心扇区、引导线标签与悬浮高亮",
+        "cover": "./covers/vl-pie-solid.webp",
+        "category": "饼图",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "PieLayout",
+            "引导线",
+            "悬浮"
+        ],
+        "runRoute": "/vl-pie-solid",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "PieLayout 实心饼、引导线标签与 setHover 高亮"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]
