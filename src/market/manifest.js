@@ -2644,5 +2644,75 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "chart-bar-negative",
+        "title": "正负值直方图",
+        "desc": "含负值的分类对比，负值柱下沉至零轴下方",
+        "cover": "./covers/chart-bar-negative.webp",
+        "category": "柱状",
+        "libs": [
+            "@vislite/chart"
+        ],
+        "tags": [
+            "对比",
+            "负值",
+            "类目"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/chart-bar-negative",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "Bar 负值数据渲染与零轴基线"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "chart-line-straight",
+        "title": "直线折线图",
+        "desc": "关闭平滑插值，折线以直线段连接各数据点",
+        "cover": "./covers/chart-line-straight.webp",
+        "category": "折线",
+        "libs": [
+            "@vislite/chart"
+        ],
+        "tags": [
+            "趋势",
+            "时序",
+            "直线"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/chart-line-straight",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "Line isSmooth 关闭的直线段折线"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

@@ -4660,5 +4660,125 @@
         ]
       }
     ]
+  },
+  {
+    "id": "chart-bar-negative",
+    "title": "正负值直方图",
+    "desc": "含负值的分类对比，负值柱下沉至零轴下方",
+    "cover": "./covers/chart-bar-negative.webp",
+    "category": "柱状",
+    "libs": [
+      "@vislite/chart"
+    ],
+    "tags": [
+      "对比",
+      "负值",
+      "类目"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/chart-bar-negative-1.0.0.zip",
+    "sizeKB": 3,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "Bar 负值数据渲染与零轴基线"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chart-line-straight",
+    "title": "直线折线图",
+    "desc": "关闭平滑插值，折线以直线段连接各数据点",
+    "cover": "./covers/chart-line-straight.webp",
+    "category": "折线",
+    "libs": [
+      "@vislite/chart"
+    ],
+    "tags": [
+      "趋势",
+      "时序",
+      "直线"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/chart-line-straight-1.0.0.zip",
+    "sizeKB": 3,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "Line isSmooth 关闭的直线段折线"
+        ]
+      }
+    ]
   }
 ]
