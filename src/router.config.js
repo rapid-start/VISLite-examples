@@ -103,6 +103,14 @@ export default defineRouter({
         component: () => import("./pages/vl-animation-tween/index.js"),
     },
 {
+        path: "/vl-map-coordinate",
+        component: () => import("./pages/vl-map-coordinate/index.js"),
+    },
+{
+        path: "/vl-transform-2d",
+        component: () => import("./pages/vl-transform-2d/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {

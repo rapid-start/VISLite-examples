@@ -4171,5 +4171,126 @@
         ]
       }
     ]
+  },
+  {
+    "id": "vl-map-coordinate",
+    "title": "地图坐标投影轮廓",
+    "desc": "MapCoordinate 封装 Eoap 投影，在线 GeoJSON 经纬度映射画布坐标并拾取",
+    "cover": "./covers/vl-map-coordinate.webp",
+    "category": "地图",
+    "libs": [
+      "vislite"
+    ],
+    "tags": [
+      "MapCoordinate",
+      "投影",
+      "GeoJSON"
+    ],
+    "runRoute": "/vl-map-coordinate",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/vl-map-coordinate-1.0.0.zip",
+    "sizeKB": 4.3,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 2.8
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "MapCoordinate Eoap 投影轮廓与区域拾取"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vl-transform-2d",
+    "title": "平移旋转缩放对照",
+    "desc": "move/rotate/scale 二维点变换，同一正方形平移、旋转、缩放并列对照",
+    "cover": "./covers/vl-transform-2d.webp",
+    "category": "交互",
+    "libs": [
+      "vislite"
+    ],
+    "tags": [
+      "变换",
+      "move",
+      "rotate",
+      "scale"
+    ],
+    "runRoute": "/vl-transform-2d",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/vl-transform-2d-1.0.0.zip",
+    "sizeKB": 4,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 1.7
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "move/rotate/scale 二维变换并列对照"
+        ]
+      }
+    ]
   }
 ]
