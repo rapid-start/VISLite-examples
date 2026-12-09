@@ -1725,5 +1725,145 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "r3d-box-grid",
+        "title": "彩色方块矩阵",
+        "desc": "5×5 等高方块按行列渐变配色，悬停拾取定位行列",
+        "cover": "./covers/r3d-box-grid.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "方块",
+            "配色"
+        ],
+        "runRoute": "/r3d-box-grid",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addBox 等高方块阵列，行列渐变配色与拾取"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-box-stack",
+        "title": "分层堆叠箱体",
+        "desc": "三层错落积木体块，按层级配色并悬停查看所属层位",
+        "cover": "./covers/r3d-box-stack.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "堆叠",
+            "层级"
+        ],
+        "runRoute": "/r3d-box-stack",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addBox 分层堆叠体块，层级配色与拾取"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-point-cloud",
+        "title": "高斯散点云",
+        "desc": "三维正态分布点团，按到中心距离渐变大小、颜色与透明度",
+        "cover": "./covers/r3d-point-cloud.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "散点",
+            "点云"
+        ],
+        "runRoute": "/r3d-point-cloud",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addPoint 高斯点云，距离渐变尺寸/颜色/透明度"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-point-sphere",
+        "title": "球面均匀散点",
+        "desc": "Fibonacci 球壳均匀分布点，按纬度渐变配色",
+        "cover": "./covers/r3d-point-sphere.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "散点",
+            "球面"
+        ],
+        "runRoute": "/r3d-point-sphere",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addPoint 球面 Fibonacci 均匀散点，纬度渐变"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

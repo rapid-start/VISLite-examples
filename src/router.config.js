@@ -31,6 +31,22 @@ export default defineRouter({
         component: () => import("./pages/r3d-points/index.js"),
     },
 {
+        path: "/r3d-box-grid",
+        component: () => import("./pages/r3d-box-grid/index.js"),
+    },
+{
+        path: "/r3d-box-stack",
+        component: () => import("./pages/r3d-box-stack/index.js"),
+    },
+{
+        path: "/r3d-point-cloud",
+        component: () => import("./pages/r3d-point-cloud/index.js"),
+    },
+{
+        path: "/r3d-point-sphere",
+        component: () => import("./pages/r3d-point-sphere/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {
