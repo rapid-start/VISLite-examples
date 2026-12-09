@@ -2250,5 +2250,110 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "vl-cardinal-spline",
+        "title": "Cardinal 样条曲线",
+        "desc": "Cardinal 插值在控制点间生成平滑样条，叠加原始控制点与折线对照",
+        "cover": "./covers/vl-cardinal-spline.webp",
+        "category": "折线",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "插值",
+            "样条曲线",
+            "Cardinal"
+        ],
+        "runRoute": "/vl-cardinal-spline",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "Cardinal 样条插值曲线与控制点对照"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "vl-ruler-scale",
+        "title": "坐标轴刻度尺",
+        "desc": "ruler 按数据范围与段数生成均匀刻度，映射到坐标轴刻度线与标签",
+        "cover": "./covers/vl-ruler-scale.webp",
+        "category": "交互",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "ruler",
+            "刻度",
+            "坐标轴"
+        ],
+        "runRoute": "/vl-ruler-scale",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "ruler 刻度计算与坐标轴刻度标注"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "vl-animation-tween",
+        "title": "补间动画演示",
+        "desc": "animation 进度 0→1 驱动进度条宽度与数值，支持提前停止与重放",
+        "cover": "./covers/vl-animation-tween.webp",
+        "category": "交互",
+        "libs": [
+            "vislite"
+        ],
+        "tags": [
+            "animation",
+            "补间",
+            "动画"
+        ],
+        "runRoute": "/vl-animation-tween",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "animation 补间进度驱动进度条与重放"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

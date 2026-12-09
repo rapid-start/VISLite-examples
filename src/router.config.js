@@ -91,6 +91,18 @@ export default defineRouter({
         component: () => import("./pages/vl-pie-solid/index.js"),
     },
 {
+        path: "/vl-cardinal-spline",
+        component: () => import("./pages/vl-cardinal-spline/index.js"),
+    },
+{
+        path: "/vl-ruler-scale",
+        component: () => import("./pages/vl-ruler-scale/index.js"),
+    },
+{
+        path: "/vl-animation-tween",
+        component: () => import("./pages/vl-animation-tween/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {
