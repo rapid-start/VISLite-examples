@@ -2499,5 +2499,150 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "cv-click-pick",
+        "title": "点击拾取高亮",
+        "desc": "元素 click 事件回写选中状态，命中条目高亮并在顶部展示当前选项",
+        "cover": "./covers/cv-click-pick.webp",
+        "category": "交互",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "事件",
+            "click",
+            "高亮",
+            "交互"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-click-pick",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "元素事件 + setData 回写的点击拾取"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "cv-if-switch",
+        "title": "条件渲染切换",
+        "desc": "if 按数据条件切换明细列表与概要概览两组图形，点击圆钮翻转开关",
+        "cover": "./covers/cv-if-switch.webp",
+        "category": "交互",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "if",
+            "条件渲染",
+            "切换"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-if-switch",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "if 条件渲染 + 事件翻转状态"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "cv-custom-chip",
+        "title": "自定义复合标签元素",
+        "desc": "Canvas.defineElement 注册底板加文字的 chip 复合元素，模板遍历标签数组复用",
+        "cover": "./covers/cv-custom-chip.webp",
+        "category": "自定义",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "defineElement",
+            "自定义元素",
+            "标签"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-custom-chip",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "defineElement 复合元素注册与复用"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "cv-point-grid",
+        "title": "散点标签阵列",
+        "desc": "circle 遍历城市点位按数值缩放半径，text 同步输出紧邻标签",
+        "cover": "./covers/cv-point-grid.webp",
+        "category": "散点",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "circle",
+            "散点",
+            "标签"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-point-grid",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "circle 散点 + 文字标签批量渲染"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]
