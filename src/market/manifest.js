@@ -1865,5 +1865,145 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "r3d-line-wireframe",
+        "title": "立方体线框",
+        "desc": "十二条边折线拼出立方体线框，展示 addLine 空间折线",
+        "cover": "./covers/r3d-line-wireframe.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "折线",
+            "线框"
+        ],
+        "runRoute": "/r3d-line-wireframe",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addLine 立方体十二条边闭合折线线框"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-line-orbit",
+        "title": "多层空间轨道",
+        "desc": "三条不同半径与倾角的闭合椭圆轨道叠加",
+        "cover": "./covers/r3d-line-orbit.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "折线",
+            "轨道"
+        ],
+        "runRoute": "/r3d-line-orbit",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addLine 多层倾角闭合椭圆轨道线"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-mesh-wireframe",
+        "title": "三角网格线框",
+        "desc": "同一波浪网格以 wireframe 模式渲染三角线框",
+        "cover": "./covers/r3d-mesh-wireframe.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "网格",
+            "线框"
+        ],
+        "runRoute": "/r3d-mesh-wireframe",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addMesh wireframe 波浪三角网格线框模式"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-mesh-pyramid",
+        "title": "四棱锥实体",
+        "desc": "手工顶点构四棱锥，侧面分段配色并含底面网格",
+        "cover": "./covers/r3d-mesh-pyramid.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "网格",
+            "几何体"
+        ],
+        "runRoute": "/r3d-mesh-pyramid",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addMesh 手工顶点四棱锥几何体，侧面分段配色"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

@@ -47,6 +47,22 @@ export default defineRouter({
         component: () => import("./pages/r3d-point-sphere/index.js"),
     },
 {
+        path: "/r3d-line-wireframe",
+        component: () => import("./pages/r3d-line-wireframe/index.js"),
+    },
+{
+        path: "/r3d-line-orbit",
+        component: () => import("./pages/r3d-line-orbit/index.js"),
+    },
+{
+        path: "/r3d-mesh-wireframe",
+        component: () => import("./pages/r3d-mesh-wireframe/index.js"),
+    },
+{
+        path: "/r3d-mesh-pyramid",
+        component: () => import("./pages/r3d-mesh-pyramid/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {
