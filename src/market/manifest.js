@@ -2005,5 +2005,145 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "r3d-surface-waves",
+        "title": "多峰波纹曲面",
+        "desc": "正弦叠加波纹曲面，按高度回调渐变着色",
+        "cover": "./covers/r3d-surface-waves.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "曲面",
+            "波纹"
+        ],
+        "runRoute": "/r3d-surface-waves",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addSurface 多峰波纹曲面，color 回调按高度着色"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-surface-bowl",
+        "title": "凹碗抛物面",
+        "desc": "下凹抛物面实体叠加同几何线框，双层对照",
+        "cover": "./covers/r3d-surface-bowl.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "曲面",
+            "线框"
+        ],
+        "runRoute": "/r3d-surface-bowl",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addSurface 抛物面实体 + wireframe 双层叠加"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-axes",
+        "title": "三维坐标轴演示",
+        "desc": "三轴刻度与轴名标注，配原点/端点参考点与空间参考线",
+        "cover": "./covers/r3d-axes.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "坐标轴",
+            "标注"
+        ],
+        "runRoute": "/r3d-axes",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "addAxes 三轴刻度标注，参考点与空间参考线"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "r3d-ortho",
+        "title": "正交投影对照",
+        "desc": "沿纵深排列等大方块，按钮切换正交/透视对比近大远小",
+        "cover": "./covers/r3d-ortho.webp",
+        "category": "3D 场景",
+        "libs": [
+            "@vislite/renderer3d"
+        ],
+        "tags": [
+            "WebGL",
+            "投影",
+            "对照"
+        ],
+        "runRoute": "/r3d-ortho",
+        "sourceDir": null,
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "orthographic/perspective 投影切换对照"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

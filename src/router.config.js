@@ -63,6 +63,22 @@ export default defineRouter({
         component: () => import("./pages/r3d-mesh-pyramid/index.js"),
     },
 {
+        path: "/r3d-surface-waves",
+        component: () => import("./pages/r3d-surface-waves/index.js"),
+    },
+{
+        path: "/r3d-surface-bowl",
+        component: () => import("./pages/r3d-surface-bowl/index.js"),
+    },
+{
+        path: "/r3d-axes",
+        component: () => import("./pages/r3d-axes/index.js"),
+    },
+{
+        path: "/r3d-ortho",
+        component: () => import("./pages/r3d-ortho/index.js"),
+    },
+{
         path: "/hc-candlestick",
         component: () => import("./pages/hc-candlestick/index.js"),    },
 {

@@ -3555,5 +3555,261 @@
         ]
       }
     ]
+  },
+  {
+    "id": "r3d-surface-waves",
+    "title": "多峰波纹曲面",
+    "desc": "正弦叠加波纹曲面，按高度回调渐变着色",
+    "cover": "./covers/r3d-surface-waves.webp",
+    "category": "3D 场景",
+    "libs": [
+      "@vislite/renderer3d"
+    ],
+    "tags": [
+      "WebGL",
+      "曲面",
+      "波纹"
+    ],
+    "runRoute": "/r3d-surface-waves",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/r3d-surface-waves-1.0.0.zip",
+    "sizeKB": 5.4,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 3.6
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      },
+      {
+        "name": "tools/axesTheme.js",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "addSurface 多峰波纹曲面，color 回调按高度着色"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3d-surface-bowl",
+    "title": "凹碗抛物面",
+    "desc": "下凹抛物面实体叠加同几何线框，双层对照",
+    "cover": "./covers/r3d-surface-bowl.webp",
+    "category": "3D 场景",
+    "libs": [
+      "@vislite/renderer3d"
+    ],
+    "tags": [
+      "WebGL",
+      "曲面",
+      "线框"
+    ],
+    "runRoute": "/r3d-surface-bowl",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/r3d-surface-bowl-1.0.0.zip",
+    "sizeKB": 5.2,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 3.4
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      },
+      {
+        "name": "tools/axesTheme.js",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "addSurface 抛物面实体 + wireframe 双层叠加"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3d-axes",
+    "title": "三维坐标轴演示",
+    "desc": "三轴刻度与轴名标注，配原点/端点参考点与空间参考线",
+    "cover": "./covers/r3d-axes.webp",
+    "category": "3D 场景",
+    "libs": [
+      "@vislite/renderer3d"
+    ],
+    "tags": [
+      "WebGL",
+      "坐标轴",
+      "标注"
+    ],
+    "runRoute": "/r3d-axes",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/r3d-axes-1.0.0.zip",
+    "sizeKB": 5.1,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.4
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 3.1
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      },
+      {
+        "name": "tools/axesTheme.js",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "addAxes 三轴刻度标注，参考点与空间参考线"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "r3d-ortho",
+    "title": "正交投影对照",
+    "desc": "沿纵深排列等大方块，按钮切换正交/透视对比近大远小",
+    "cover": "./covers/r3d-ortho.webp",
+    "category": "3D 场景",
+    "libs": [
+      "@vislite/renderer3d"
+    ],
+    "tags": [
+      "WebGL",
+      "投影",
+      "对照"
+    ],
+    "runRoute": "/r3d-ortho",
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/r3d-ortho-1.0.0.zip",
+    "sizeKB": 5.5,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.5
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 3.6
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 1
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.8
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      },
+      {
+        "name": "tools/axesTheme.js",
+        "sizeKB": 0.9
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "orthographic/perspective 投影切换对照"
+        ]
+      }
+    ]
   }
 ]
