@@ -2426,5 +2426,78 @@ module.exports = [
         ],
         "featured": false,
         "packaged": true
+    },
+    {
+        "id": "cv-bar-list",
+        "title": "for 循环柱状图",
+        "desc": "canvas 模板 for 遍历数据数组批量渲染柱形，柱高与标签由 $value/$index 函数绑定",
+        "cover": "./covers/cv-bar-list.webp",
+        "category": "柱状",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "for",
+            "柱状",
+            "数据驱动"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-bar-list",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "模板 for 展开 + attr 函数绑定的柱状图"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
+    },
+    {
+        "id": "cv-ring-segments",
+        "title": "多段环形占比",
+        "desc": "arc 遍历分段数据累加起始角度，按占比换算扇弧与配色，中心展示总数",
+        "cover": "./covers/cv-ring-segments.webp",
+        "category": "饼图",
+        "libs": [
+            "@vislite/canvas"
+        ],
+        "tags": [
+            "canvas",
+            "arc",
+            "环形",
+            "占比",
+            "图例"
+        ],
+        "runRoute": null,
+        "sourceDir": "examples/cv-ring-segments",
+        "files": [
+            "index.html",
+            "index.js",
+            "index.scss"
+        ],
+        "assets": [],
+        "version": "1.0.0",
+        "changelog": [
+            {
+                "version": "1.0.0",
+                "date": "2026-11-29",
+                "notes": [
+                    "多段 arc 环形占比与底部图例"
+                ]
+            }
+        ],
+        "featured": false,
+        "packaged": true
     }
 ]

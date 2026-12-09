@@ -4292,5 +4292,128 @@
         ]
       }
     ]
+  },
+  {
+    "id": "cv-bar-list",
+    "title": "for 循环柱状图",
+    "desc": "canvas 模板 for 遍历数据数组批量渲染柱形，柱高与标签由 $value/$index 函数绑定",
+    "cover": "./covers/cv-bar-list.webp",
+    "category": "柱状",
+    "libs": [
+      "@vislite/canvas"
+    ],
+    "tags": [
+      "canvas",
+      "for",
+      "柱状",
+      "数据驱动"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/cv-bar-list-1.0.0.zip",
+    "sizeKB": 3.4,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 2.8
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "模板 for 展开 + attr 函数绑定的柱状图"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cv-ring-segments",
+    "title": "多段环形占比",
+    "desc": "arc 遍历分段数据累加起始角度，按占比换算扇弧与配色，中心展示总数",
+    "cover": "./covers/cv-ring-segments.webp",
+    "category": "饼图",
+    "libs": [
+      "@vislite/canvas"
+    ],
+    "tags": [
+      "canvas",
+      "arc",
+      "环形",
+      "占比",
+      "图例"
+    ],
+    "runRoute": null,
+    "version": "1.0.0",
+    "featured": false,
+    "packaged": true,
+    "zip": "./downloads/cv-ring-segments-1.0.0.zip",
+    "sizeKB": 3.6,
+    "files": [
+      {
+        "name": "index.html",
+        "sizeKB": 0.3
+      },
+      {
+        "name": "index.js",
+        "sizeKB": 2.6
+      },
+      {
+        "name": "index.scss",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "index.css",
+        "sizeKB": 0.1
+      },
+      {
+        "name": "webpack.config.js",
+        "sizeKB": 0.7
+      },
+      {
+        "name": "package.json",
+        "sizeKB": 0.6
+      },
+      {
+        "name": "README.md",
+        "sizeKB": 1
+      }
+    ],
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-29",
+        "notes": [
+          "多段 arc 环形占比与底部图例"
+        ]
+      }
+    ]
   }
 ]
