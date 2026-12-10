@@ -50,12 +50,12 @@
     "xhtml-to-json": "^0.2.1"
   },
   "dependencies": {
-    "@vislite/canvas": "^1.2.0-alpha.0",
+    "@vislite/canvas": "^1.2.0",
     "@vislite/chart": "^1.1.0",
-    "@vislite/renderer3d": "^0.1.0-alpha.0",
-    "h5charts": "^1.1.0-alpha.1",
+    "@vislite/renderer3d": "^0.1.0",
+    "h5charts": "^1.1.0",
     "pointin": "^0.1.1",
-    "vislite": "^2.0.0-next.3",
+    "vislite": "^2.0.0",
     "zipaper": "^0.5.0"
   }
 }

@@ -84,7 +84,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3
+        "sizeKB": 3.1
       },
       {
         "name": "index.scss",
@@ -108,7 +108,7 @@
       },
       {
         "name": "assets/flare.json",
-        "sizeKB": 11.7
+        "sizeKB": 12.1
       }
     ],
     "changelog": [
@@ -147,7 +147,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.7
+        "sizeKB": 1.8
       },
       {
         "name": "index.scss",
@@ -163,7 +163,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -206,7 +206,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.7
+        "sizeKB": 2.8
       },
       {
         "name": "index.scss",
@@ -222,7 +222,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -230,7 +230,7 @@
       },
       {
         "name": "assets/flare.json",
-        "sizeKB": 11.7
+        "sizeKB": 12.1
       }
     ],
     "changelog": [
@@ -328,11 +328,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 6.1
+        "sizeKB": 6.3
       },
       {
         "name": "index.scss",
-        "sizeKB": 1.4
+        "sizeKB": 1.5
       },
       {
         "name": "index.css",
@@ -379,7 +379,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/line-simple-1.0.0.zip",
-    "sizeKB": 2.8,
+    "sizeKB": 2.9,
     "files": [
       {
         "name": "index.html",
@@ -505,7 +505,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.5
+        "sizeKB": 3.6
       },
       {
         "name": "index.scss",
@@ -528,35 +528,35 @@
         "sizeKB": 1.8
       },
       {
-        "name": "tools/geometry/index.js",
-        "sizeKB": 6
+        "name": "tools\\geometry\\index.js",
+        "sizeKB": 6.2
       },
       {
-        "name": "tools/geometry/tool/circle.js",
+        "name": "tools\\geometry\\tool\\circle.js",
         "sizeKB": 0.5
       },
       {
-        "name": "tools/geometry/prism-horizontal.js",
+        "name": "tools\\geometry\\prism-horizontal.js",
         "sizeKB": 1.2
       },
       {
-        "name": "tools/geometry/prism-vertical.js",
-        "sizeKB": 1.6
+        "name": "tools\\geometry\\prism-vertical.js",
+        "sizeKB": 1.7
       },
       {
-        "name": "tools/geometry/sphere-fragment.js",
+        "name": "tools\\geometry\\sphere-fragment.js",
         "sizeKB": 1.1
       },
       {
-        "name": "tools/mergeOption.js",
+        "name": "tools\\mergeOption.js",
         "sizeKB": 0.2
       },
       {
-        "name": "tools/geometry/tool/rotateLine.js",
-        "sizeKB": 1.3
+        "name": "tools\\geometry\\tool\\rotateLine.js",
+        "sizeKB": 1.4
       },
       {
-        "name": "tools/geometry/tool/triangles.js",
+        "name": "tools\\geometry\\tool\\triangles.js",
         "sizeKB": 1
       }
     ],
@@ -588,7 +588,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/sankey-1.0.0.zip",
-    "sizeKB": 6.2,
+    "sizeKB": 6.8,
     "files": [
       {
         "name": "index.html",
@@ -596,7 +596,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.6
+        "sizeKB": 2.7
       },
       {
         "name": "index.scss",
@@ -616,15 +616,19 @@
       },
       {
         "name": "README.md",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "assets/sankey.json",
-        "sizeKB": 6.9
+        "sizeKB": 7
+      },
+      {
+        "name": "tools\\fetchData.js",
+        "sizeKB": 0.8
       },
       {
         "name": "toSankeyImageData.js",
-        "sizeKB": 3.7
+        "sizeKB": 3.9
       }
     ],
     "changelog": [
@@ -667,7 +671,7 @@
       },
       {
         "name": "index.scss",
-        "sizeKB": 2.1
+        "sizeKB": 2.3
       },
       {
         "name": "index.css",
@@ -714,7 +718,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/ring3d-1.0.0.zip",
-    "sizeKB": 5.4,
+    "sizeKB": 5.5,
     "files": [
       {
         "name": "index.html",
@@ -722,7 +726,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 5.5
+        "sizeKB": 5.7
       },
       {
         "name": "index.scss",
@@ -745,11 +749,11 @@
         "sizeKB": 1.1
       },
       {
-        "name": "tools/to3dColor.js",
-        "sizeKB": 0.5
+        "name": "tools\\to3dColor.js",
+        "sizeKB": 0.6
       },
       {
-        "name": "tools/getStyles.js",
+        "name": "tools\\getStyles.js",
         "sizeKB": 0.4
       }
     ],
@@ -785,11 +789,11 @@
     "files": [
       {
         "name": "index.html",
-        "sizeKB": 2.1
+        "sizeKB": 2.2
       },
       {
         "name": "index.js",
-        "sizeKB": 0.6
+        "sizeKB": 0.7
       },
       {
         "name": "index.scss",
@@ -853,7 +857,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 11.9
+        "sizeKB": 12.2
       },
       {
         "name": "index.scss",
@@ -916,11 +920,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.5
+        "sizeKB": 4.6
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.7
+        "sizeKB": 0.8
       },
       {
         "name": "index.css",
@@ -939,11 +943,11 @@
         "sizeKB": 1.1
       },
       {
-        "name": "tools/offsetValue.js",
+        "name": "tools\\offsetValue.js",
         "sizeKB": 0.6
       },
       {
-        "name": "tools/isMobile.js",
+        "name": "tools\\isMobile.js",
         "sizeKB": 0.1
       }
     ],
@@ -984,11 +988,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 5.3
+        "sizeKB": 5.4
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -1007,7 +1011,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -1108,7 +1112,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.5
+        "sizeKB": 4.6
       },
       {
         "name": "index.scss",
@@ -1131,7 +1135,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -1173,11 +1177,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.9
+        "sizeKB": 2
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.6
+        "sizeKB": 0.7
       },
       {
         "name": "index.css",
@@ -1193,11 +1197,11 @@
       },
       {
         "name": "README.md",
-        "sizeKB": 1.1
+        "sizeKB": 1
       },
       {
         "name": "assets/box.obj",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "assets/box.mtl",
@@ -1374,7 +1378,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -1418,11 +1422,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.6
+        "sizeKB": 1.7
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.1
+        "sizeKB": 0.2
       },
       {
         "name": "index.css",
@@ -1823,7 +1827,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/hc-line-dual-axis-1.0.0.zip",
-    "sizeKB": 3.5,
+    "sizeKB": 3.4,
     "files": [
       {
         "name": "index.html",
@@ -2244,7 +2248,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.7
+        "sizeKB": 3.8
       },
       {
         "name": "index.scss",
@@ -2295,7 +2299,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/hc-map-lines-1.0.0.zip",
-    "sizeKB": 3.8,
+    "sizeKB": 3.9,
     "files": [
       {
         "name": "index.html",
@@ -2303,7 +2307,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.5
+        "sizeKB": 2.6
       },
       {
         "name": "index.scss",
@@ -2362,7 +2366,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.7
+        "sizeKB": 2.8
       },
       {
         "name": "index.scss",
@@ -2421,11 +2425,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.5
+        "sizeKB": 2.6
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.1
+        "sizeKB": 0.2
       },
       {
         "name": "index.css",
@@ -2437,7 +2441,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -2480,7 +2484,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 0.8
+        "sizeKB": 0.9
       },
       {
         "name": "index.scss",
@@ -2539,7 +2543,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 0.7
+        "sizeKB": 0.8
       },
       {
         "name": "index.scss",
@@ -2673,7 +2677,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -2716,7 +2720,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.3
+        "sizeKB": 1.4
       },
       {
         "name": "index.scss",
@@ -2732,7 +2736,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -2826,7 +2830,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/hc-3d-vector-1.0.0.zip",
-    "sizeKB": 3.4,
+    "sizeKB": 3.5,
     "files": [
       {
         "name": "index.html",
@@ -2834,7 +2838,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.3
+        "sizeKB": 1.4
       },
       {
         "name": "index.scss",
@@ -2952,7 +2956,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 0.8
+        "sizeKB": 0.9
       },
       {
         "name": "index.scss",
@@ -2968,7 +2972,7 @@
       },
       {
         "name": "package.json",
-        "sizeKB": 0.6
+        "sizeKB": 0.5
       },
       {
         "name": "README.md",
@@ -3011,7 +3015,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.7
+        "sizeKB": 1.8
       },
       {
         "name": "index.scss",
@@ -3071,11 +3075,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 5.1
+        "sizeKB": 5.3
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -3094,7 +3098,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3135,11 +3139,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.9
+        "sizeKB": 5
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -3158,7 +3162,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3199,11 +3203,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.6
+        "sizeKB": 4.8
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -3222,7 +3226,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3255,7 +3259,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/r3d-point-sphere-1.0.0.zip",
-    "sizeKB": 5.9,
+    "sizeKB": 6,
     "files": [
       {
         "name": "index.html",
@@ -3263,11 +3267,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 4.5
+        "sizeKB": 4.6
       },
       {
         "name": "index.scss",
-        "sizeKB": 1
+        "sizeKB": 1.1
       },
       {
         "name": "index.css",
@@ -3286,7 +3290,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3327,11 +3331,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.8
+        "sizeKB": 2.9
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3350,7 +3354,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3391,11 +3395,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.4
+        "sizeKB": 3.5
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3414,7 +3418,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3455,11 +3459,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.6
+        "sizeKB": 3.7
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3478,7 +3482,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3519,11 +3523,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.7
+        "sizeKB": 3.8
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3542,7 +3546,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3583,11 +3587,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.6
+        "sizeKB": 3.7
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3606,7 +3610,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3647,11 +3651,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.4
+        "sizeKB": 3.5
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3670,7 +3674,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3711,11 +3715,11 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.1
+        "sizeKB": 3.2
       },
       {
         "name": "index.scss",
-        "sizeKB": 0.5
+        "sizeKB": 0.6
       },
       {
         "name": "index.css",
@@ -3734,7 +3738,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3775,7 +3779,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3.6
+        "sizeKB": 3.7
       },
       {
         "name": "index.scss",
@@ -3798,7 +3802,7 @@
         "sizeKB": 1
       },
       {
-        "name": "tools/axesTheme.js",
+        "name": "tools\\axesTheme.js",
         "sizeKB": 0.9
       }
     ],
@@ -3951,7 +3955,7 @@
     "featured": false,
     "packaged": true,
     "zip": "./downloads/vl-pie-solid-1.0.0.zip",
-    "sizeKB": 3.9,
+    "sizeKB": 4,
     "files": [
       {
         "name": "index.html",
@@ -4079,7 +4083,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.8
+        "sizeKB": 1.9
       },
       {
         "name": "index.scss",
@@ -4139,7 +4143,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.6
+        "sizeKB": 1.7
       },
       {
         "name": "index.scss",
@@ -4403,7 +4407,7 @@
       },
       {
         "name": "README.md",
-        "sizeKB": 1
+        "sizeKB": 0.9
       }
     ],
     "changelog": [
@@ -4445,7 +4449,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2
+        "sizeKB": 2.1
       },
       {
         "name": "index.scss",
@@ -4506,7 +4510,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.8
+        "sizeKB": 2.9
       },
       {
         "name": "index.scss",
@@ -4526,7 +4530,7 @@
       },
       {
         "name": "README.md",
-        "sizeKB": 1
+        "sizeKB": 0.9
       }
     ],
     "changelog": [
@@ -4567,7 +4571,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.4
+        "sizeKB": 1.5
       },
       {
         "name": "index.scss",
@@ -4628,7 +4632,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 1.6
+        "sizeKB": 1.7
       },
       {
         "name": "index.scss",
@@ -4809,7 +4813,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 3
+        "sizeKB": 3.1
       },
       {
         "name": "index.scss",
@@ -4870,7 +4874,7 @@
       },
       {
         "name": "index.js",
-        "sizeKB": 2.4
+        "sizeKB": 2.5
       },
       {
         "name": "index.scss",
